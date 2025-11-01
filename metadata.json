@@ -1,0 +1,7 @@
+{
+  "name": "Apple Farmer's Assistant",
+  "description": "An application to help apple farmers identify apple variety, ripeness, and potential diseases by analyzing a photo of an apple.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
